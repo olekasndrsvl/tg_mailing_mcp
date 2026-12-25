@@ -6,6 +6,6 @@ gem "dotenv", "~> 3.2"
 gem "mcp"
 gem "pg", "~> 1.6"
 gem "puma"
-gem "rails", "~> 8.0"
+gem "rails", "~> 8.1"
 gem "telegram-bot-ruby", "~> 2.6"
 gem "tzinfo-data", platforms: :windows

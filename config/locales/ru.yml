@@ -1,0 +1,28 @@
+ru:
+  telegram:
+    polling_started: "Запущен приём сообщений Telegram."
+    polling_stopped: "Приём сообщений Telegram остановлен."
+    registered: "Регистрация завершена. Ваш ID — %{id}."
+    sent: "Сообщение отправлено. ID сообщения — %{id}."
+    errors:
+      polling: "Не удалось получить обновления Telegram (%{error}). Повтор через 5 секунд."
+      processing: "Не удалось обработать сообщение Telegram (%{error})."
+      username_not_found: "Пользователь с таким ником не найден среди зарегистрированных получателей."
+      ambiguous_username: "У нескольких пользователей совпадает ник. Уточните получателя перед отправкой."
+      missing_token: "Задайте TELEGRAM_BOT_TOKEN в .env и перезапустите приложение."
+      private_chat: "Регистрация доступна только в личном чате с ботом."
+      unregistered: "Пользователь должен сначала отправить боту /start."
+      rejected: "Telegram отклонил сообщение. Проверьте токен, чат и права бота."
+      unconfirmed: "Не удалось подтвердить отправку. Проверьте чат перед повторной попыткой."
+  activerecord:
+    models:
+      user: "Пользователь"
+    attributes:
+      user:
+        telegram_id: "ID пользователя Telegram"
+        chat_id: "ID чата"
+    errors:
+      messages:
+        record_invalid: "Ошибка проверки данных: %{errors}"
+        blank: "не указан"
+        taken: "уже используется"

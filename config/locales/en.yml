@@ -1,0 +1,28 @@
+en:
+  telegram:
+    polling_started: "Telegram polling started."
+    polling_stopped: "Telegram polling stopped."
+    registered: "Registration complete. Your ID is %{id}."
+    sent: "Message sent. Message ID is %{id}."
+    errors:
+      polling: "Telegram polling failed (%{error}). Retrying in 5 seconds."
+      processing: "Could not process the Telegram message (%{error})."
+      username_not_found: "No registered recipient has this username."
+      ambiguous_username: "Multiple users have this username. Confirm the recipient before sending."
+      missing_token: "Set TELEGRAM_BOT_TOKEN in .env and restart the application."
+      private_chat: "Registration is only available in a private chat with the bot."
+      unregistered: "The user must send /start to the bot first."
+      rejected: "Telegram rejected the message. Check the token, chat and bot permissions."
+      unconfirmed: "Delivery could not be confirmed. Check the chat before retrying."
+  activerecord:
+    models:
+      user: "User"
+    attributes:
+      user:
+        telegram_id: "Telegram ID"
+        chat_id: "Chat ID"
+    errors:
+      messages:
+        record_invalid: "Validation failed: %{errors}"
+        blank: "can't be blank"
+        taken: "has already been taken"

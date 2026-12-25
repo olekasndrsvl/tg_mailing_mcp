@@ -1,0 +1,20 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  host: <%= ENV.fetch("DB_HOST", "127.0.0.1") %>
+  port: <%= ENV.fetch("DB_PORT", 5432) %>
+  username: <%= ENV.fetch("DB_USER", "postgres").to_json %>
+  password: <%= ENV["DB_PASS"].to_json %>
+  pool: <%= ENV.fetch("RAILS_MAX_THREADS", 5) %>
+
+development:
+  <<: *default
+  database: mcp_tg_development
+
+test:
+  <<: *default
+  database: mcp_tg_test
+
+production:
+  <<: *default
+  database: mcp_tg_production

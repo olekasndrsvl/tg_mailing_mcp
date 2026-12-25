@@ -7,5 +7,5 @@ gem "mcp"
 gem "pg", "~> 1.6"
 gem "puma"
 gem "rails", "~> 8.0"
-gem "telegram-bot-ruby", "~> 2.6"
+gem "telegram-bot-ruby", "~> 2.10"
 gem "tzinfo-data", platforms: :windows
